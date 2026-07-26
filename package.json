@@ -1,0 +1,48 @@
+{
+  "name": "pi-message-timestamps",
+  "version": "0.1.0",
+  "description": "A Pi extension that displays a locale-formatted timestamp after each assistant turn. Nothing else.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "timestamp",
+    "timestamps"
+  ],
+  "license": "MIT",
+  "author": "user1303836",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/user1303836/pi-message-timestamps.git"
+  },
+  "homepage": "https://github.com/user1303836/pi-message-timestamps#readme",
+  "bugs": {
+    "url": "https://github.com/user1303836/pi-message-timestamps/issues"
+  },
+  "files": [
+    "extensions",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "4.1.9"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/message-timestamps.ts"
+    ]
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
